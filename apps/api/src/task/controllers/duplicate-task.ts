@@ -1,3 +1,4 @@
+import { autoWatchCreatedTask } from "./auto-watch-created-task";
 import { createId } from "@paralleldrive/cuid2";
 import { and, eq, isNotNull } from "drizzle-orm";
 import { HTTPException } from "hono/http-exception";
@@ -435,6 +436,7 @@ async function duplicateTask({
               .returning()
           : [];
 
+      if (!occurrence) await autoWatchCreatedTask(tx, task.id, currentUserId);
       return { task, relations };
     });
   } catch (error) {

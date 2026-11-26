@@ -727,7 +727,9 @@
 			"stopSendingDescription": "इस वर्कस्पेस की सूचनाएँ केवल Kaneo में दिखेंगी।",
 			"stopSendingTitle": "{{workspaceName}} से भेजना बंद करें?",
 			"workspacesDescription": "चुनें कि कौन से वर्कस्पेस और प्रोजेक्ट आपके चैनल उपयोग कर सकते हैं।",
-			"workspacesTitle": "वर्कस्पेस"
+			"workspacesTitle": "वर्कस्पेस",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"preferencesPage": {
 			"title": "प्राथमिकताएँ",
@@ -3093,6 +3095,10 @@
 				"title": "समय ट्रैकिंग शुरू",
 				"contentWithTask": "कार्य पर समय ट्रैकिंग शुरू: {{taskTitle}}",
 				"contentWithoutTask": "एक कार्य पर समय ट्रैकिंग शुरू"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"inbox": {
@@ -3396,7 +3402,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "कार्य"

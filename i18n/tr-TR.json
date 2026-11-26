@@ -727,7 +727,9 @@
 			"stopSendingDescription": "Bu çalışma alanındaki bildirimler yalnızca Kaneo'da görünecek.",
 			"stopSendingTitle": "{{workspaceName}} için gönderim durdurulsun mu?",
 			"workspacesDescription": "Kanallarınızı hangi çalışma alanlarının ve projelerin kullanabileceğini seçin.",
-			"workspacesTitle": "Çalışma alanları"
+			"workspacesTitle": "Çalışma alanları",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"preferencesPage": {
 			"title": "Tercihler",
@@ -3085,6 +3087,10 @@
 			"task_overdue": {
 				"title": "Talep gecikti",
 				"content": "{{taskTitle}} talebinin bitiş tarihi geçti"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"reminderLeadTime": {
@@ -3396,7 +3402,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "Talep"

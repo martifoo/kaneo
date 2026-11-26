@@ -719,7 +719,9 @@
 			"stopSendingDescription": "このワークスペースからの通知は Kaneo 内にのみ表示されます。",
 			"stopSendingTitle": "{{workspaceName}} からの送信を停止しますか？",
 			"workspacesDescription": "チャンネルを使用できるワークスペースとプロジェクトを選択します。",
-			"workspacesTitle": "ワークスペース"
+			"workspacesTitle": "ワークスペース",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"preferencesPage": {
 			"title": "環境設定",
@@ -3039,6 +3041,10 @@
 				"title": "時間計測を開始しました",
 				"contentWithTask": "タスク「{{taskTitle}}」の時間計測を開始しました",
 				"contentWithoutTask": "タスクの時間計測を開始しました"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"inbox": {
@@ -3342,7 +3348,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "タスク"

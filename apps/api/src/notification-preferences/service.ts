@@ -36,6 +36,7 @@ export type NotificationPreferenceResponse = {
   webhookSecretConfigured: boolean;
   maskedWebhookSecret: string | null;
   taskAssignmentEnabled: boolean;
+  autoWatchCreatedTasks: boolean;
   taskCommentEnabled: boolean;
   taskStatusChangeEnabled: boolean;
   dueDateReminderEnabled: boolean;
@@ -71,6 +72,7 @@ export type UpdateNotificationPreferenceInput = {
   webhookUrl?: string | null;
   webhookSecret?: string | null;
   taskAssignmentEnabled?: boolean;
+  autoWatchCreatedTasks?: boolean;
   taskCommentEnabled?: boolean;
   taskStatusChangeEnabled?: boolean;
   dueDateReminderEnabled?: boolean;
@@ -226,6 +228,7 @@ export async function getNotificationPreferences(
     webhookSecretConfigured: Boolean(decryptedPreference?.webhookSecret),
     maskedWebhookSecret: maskValue(decryptedPreference?.webhookSecret),
     taskAssignmentEnabled: preference?.taskAssignmentEnabled ?? true,
+    autoWatchCreatedTasks: preference?.autoWatchCreatedTasks ?? false,
     taskCommentEnabled: preference?.taskCommentEnabled ?? true,
     taskStatusChangeEnabled: preference?.taskStatusChangeEnabled ?? true,
     dueDateReminderEnabled: preference?.dueDateReminderEnabled ?? true,
@@ -411,6 +414,8 @@ export async function updateNotificationPreferences(
         : (encryptSecret(webhookSecret) ?? null),
     taskAssignmentEnabled:
       input.taskAssignmentEnabled ?? existing?.taskAssignmentEnabled ?? true,
+    autoWatchCreatedTasks:
+      input.autoWatchCreatedTasks ?? existing?.autoWatchCreatedTasks ?? false,
     taskCommentEnabled:
       input.taskCommentEnabled ?? existing?.taskCommentEnabled ?? true,
     taskStatusChangeEnabled:

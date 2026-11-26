@@ -1,3 +1,4 @@
+import { autoWatchCreatedTask } from "./auto-watch-created-task";
 import { extractAssetIds } from "../../storage/cleanup-assets";
 import { and, eq, inArray, isNull } from "drizzle-orm";
 import { HTTPException } from "hono/http-exception";
@@ -235,6 +236,7 @@ async function createTask({
       );
     }
 
+    if (task) await autoWatchCreatedTask(tx, task.id, currentUserId);
     return task;
   });
 

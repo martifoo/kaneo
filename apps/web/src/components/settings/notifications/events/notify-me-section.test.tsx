@@ -38,6 +38,7 @@ const preferences = {
   emailAddress: "mina@example.com",
   emailEnabled: false,
   taskAssignmentEnabled: true,
+  autoWatchCreatedTasks: false,
   taskCommentEnabled: true,
   taskStatusChangeEnabled: true,
   dueDateReminderEnabled: true,
@@ -58,6 +59,18 @@ describe("NotifyMeSection", () => {
     updatePreferences.mockReset();
     updatePreferences.mockResolvedValue(undefined);
     hookOptions.mockReset();
+  });
+
+  it("saves the creator watch preference", () => {
+    render(<NotifyMeSection preferences={preferences} />);
+    fireEvent.click(
+      screen.getByRole("switch", {
+        name: "settings:notificationsPage.autoWatchCreatedTasks",
+      }),
+    );
+    expect(updatePreferences).toHaveBeenCalledWith({
+      autoWatchCreatedTasks: true,
+    });
   });
 
   it("saves a switch immediately and quietly, without a save button", () => {

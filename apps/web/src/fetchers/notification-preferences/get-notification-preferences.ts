@@ -36,6 +36,7 @@ export type NotificationPreferences = {
   webhookSecretConfigured: boolean;
   maskedWebhookSecret: string | null;
   taskAssignmentEnabled: boolean;
+  autoWatchCreatedTasks: boolean;
   taskCommentEnabled: boolean;
   taskStatusChangeEnabled: boolean;
   dueDateReminderEnabled: boolean;

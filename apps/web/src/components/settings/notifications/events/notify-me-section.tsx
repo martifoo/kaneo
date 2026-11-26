@@ -24,6 +24,16 @@ export function NotifyMeSection({ preferences }: NotifyMeSectionProps) {
     >
       <SettingsCard>
         <EventSwitchRow
+          title={t("settings:notificationsPage.autoWatchCreatedTasks")}
+          description={t(
+            "settings:notificationsPage.autoWatchCreatedTasksHint",
+          )}
+          checked={state.autoWatchCreatedTasks}
+          onCheckedChange={(checked) =>
+            setSwitch("autoWatchCreatedTasks", checked)
+          }
+        />
+        <EventSwitchRow
           title={t("settings:notificationsPage.eventTaskAssignments")}
           description={t("settings:notificationsPage.eventTaskAssignmentsHint")}
           checked={state.taskAssignmentEnabled}

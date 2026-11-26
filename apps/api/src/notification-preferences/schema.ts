@@ -16,6 +16,10 @@ export const updatePreferencesBody = z.object({
   webhookUrl: z.string().nullable().optional(),
   webhookSecret: z.string().nullable().optional(),
   taskAssignmentEnabled: z.boolean().optional(),
+  autoWatchCreatedTasks: z.boolean().optional().openapi({
+    description:
+      "Automatically watch tasks you create from now on. Existing watches are unchanged.",
+  }),
   taskCommentEnabled: z.boolean().optional(),
   taskStatusChangeEnabled: z.boolean().optional(),
   dueDateReminderEnabled: z.boolean().optional(),

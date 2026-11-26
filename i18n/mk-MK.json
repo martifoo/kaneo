@@ -727,7 +727,9 @@
 			"stopSendingDescription": "Известувањата од овој работен простор ќе се прикажуваат само во Kaneo.",
 			"stopSendingTitle": "Да се престане со испраќање од {{workspaceName}}?",
 			"workspacesDescription": "Избери кои работни простори и проекти можат да ги користат твоите канали.",
-			"workspacesTitle": "Работни простори"
+			"workspacesTitle": "Работни простори",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"preferencesPage": {
 			"title": "Преференции",
@@ -3085,6 +3087,10 @@
 			"task_overdue": {
 				"title": "Задачата е задоцнета",
 				"content": "{{taskTitle}} го помина крајниот рок"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"reminderLeadTime": {
@@ -3396,7 +3402,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "Задача"

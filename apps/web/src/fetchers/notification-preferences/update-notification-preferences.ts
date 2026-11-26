@@ -15,6 +15,7 @@ export type UpdateNotificationPreferencesRequest = {
   webhookUrl?: string | null;
   webhookSecret?: string | null;
   taskAssignmentEnabled?: boolean;
+  autoWatchCreatedTasks?: boolean;
   taskCommentEnabled?: boolean;
   taskStatusChangeEnabled?: boolean;
   dueDateReminderEnabled?: boolean;

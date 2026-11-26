@@ -718,7 +718,9 @@
 			"stopSendingDescription": "此工作區的通知將只會顯示在 Kaneo 中。",
 			"stopSendingTitle": "要停止從 {{workspaceName}} 傳送通知嗎？",
 			"workspacesDescription": "選擇哪些工作區與專案可以使用你的管道。",
-			"workspacesTitle": "工作區"
+			"workspacesTitle": "工作區",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"preferencesPage": {
 			"title": "偏好設定",
@@ -3039,6 +3041,10 @@
 				"title": "已開始計時",
 				"contentWithTask": "已開始為任務 {{taskTitle}} 計時",
 				"contentWithoutTask": "已開始為某個任務計時"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"inbox": {
@@ -3342,7 +3348,10 @@
 				"saving": "儲存中…",
 				"saveFailed": "無法儲存變更",
 				"retrySave": "重試"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "任務"

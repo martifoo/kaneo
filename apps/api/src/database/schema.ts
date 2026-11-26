@@ -8,6 +8,7 @@ import {
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   text,
   timestamp,
   unique,
@@ -734,6 +735,22 @@ export const taskTable = pgTable(
   ],
 );
 
+export const taskWatcherTable = pgTable(
+  "task_watcher",
+  {
+    taskId: text("task_id")
+      .notNull()
+      .references(() => taskTable.id, { onDelete: "cascade" }),
+    userId: text("user_id")
+      .notNull()
+      .references(() => userTable.id, { onDelete: "cascade" }),
+  },
+  (table) => [
+    primaryKey({ columns: [table.taskId, table.userId] }),
+    index("task_watcher_user_id_idx").on(table.userId),
+  ],
+);
+
 export const billingReminderSentTable = pgTable(
   "billing_reminder_sent",
   {
@@ -1033,6 +1050,9 @@ export const userNotificationPreferenceTable = pgTable(
     webhookSecret: text("webhook_secret"),
     taskAssignmentEnabled: boolean("task_assignment_enabled")
       .default(true)
+      .notNull(),
+    autoWatchCreatedTasks: boolean("auto_watch_created_tasks")
+      .default(false)
       .notNull(),
     taskCommentEnabled: boolean("task_comment_enabled").default(true).notNull(),
     taskStatusChangeEnabled: boolean("task_status_change_enabled")

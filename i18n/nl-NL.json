@@ -1198,7 +1198,9 @@
 			"stopSendingDescription": "Meldingen uit deze werkruimte worden dan alleen in Kaneo getoond.",
 			"stopSendingTitle": "Stoppen met versturen vanuit {{workspaceName}}?",
 			"workspacesDescription": "Kies welke werkruimtes en projecten je kanalen mogen gebruiken.",
-			"workspacesTitle": "Werkruimtes"
+			"workspacesTitle": "Werkruimtes",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"workspaceRoles": {
 			"pageTitle": "Rollen",
@@ -3085,6 +3087,10 @@
 			"task_overdue": {
 				"title": "Taak te laat",
 				"content": "{{taskTitle}} is over de einddatum heen"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"reminderLeadTime": {
@@ -3396,7 +3402,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "Taak"

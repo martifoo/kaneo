@@ -1206,7 +1206,9 @@
 			"stopSendingDescription": "Las notificaciones de este espacio de trabajo solo se mostrarán en Kaneo.",
 			"stopSendingTitle": "¿Dejar de enviar desde {{workspaceName}}?",
 			"workspacesDescription": "Elige qué espacios de trabajo y proyectos pueden usar tus canales.",
-			"workspacesTitle": "Espacios de trabajo"
+			"workspacesTitle": "Espacios de trabajo",
+			"autoWatchCreatedTasks": "Watch my new tasks",
+			"autoWatchCreatedTasksHint": "Automatically watch tasks you create to receive updates. You can unwatch them at any time."
 		},
 		"workspaceRoles": {
 			"pageTitle": "Roles",
@@ -3135,6 +3137,10 @@
 			"task_overdue": {
 				"title": "Tarea vencida",
 				"content": "{{taskTitle}} ha superado su fecha de vencimiento"
+			},
+			"task_watched_assignee_changed": {
+				"content": "The assignee of {{taskTitle}} changed.",
+				"title": "Task assignee changed"
 			}
 		},
 		"reminderLeadTime": {
@@ -3450,7 +3456,10 @@
 				"saving": "Saving…",
 				"saveFailed": "Changes could not be saved",
 				"retrySave": "Retry"
-			}
+			},
+			"unwatchTask": "Stop watching task",
+			"watchError": "Could not update task watch.",
+			"watchTask": "Watch task"
 		},
 		"entity": {
 			"task": "Tarea"

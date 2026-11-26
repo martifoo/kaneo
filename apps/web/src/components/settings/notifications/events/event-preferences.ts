@@ -3,6 +3,7 @@ import { type LeadTime, leadTimeFromMinutes } from "./lead-time";
 
 export type EventSwitchKey =
   | "taskAssignmentEnabled"
+  | "autoWatchCreatedTasks"
   | "taskCommentEnabled"
   | "taskStatusChangeEnabled"
   | "dueDateReminderEnabled";
@@ -16,6 +17,7 @@ export function toEventPreferences(
 ): EventPreferences {
   return {
     taskAssignmentEnabled: preferences.taskAssignmentEnabled,
+    autoWatchCreatedTasks: preferences.autoWatchCreatedTasks,
     taskCommentEnabled: preferences.taskCommentEnabled,
     taskStatusChangeEnabled: preferences.taskStatusChangeEnabled,
     dueDateReminderEnabled: preferences.dueDateReminderEnabled,

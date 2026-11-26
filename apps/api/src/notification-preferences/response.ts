@@ -44,6 +44,7 @@ export const notificationPreferenceSchema = z
     webhookSecretConfigured: z.boolean(),
     maskedWebhookSecret: z.string().nullable(),
     taskAssignmentEnabled: z.boolean(),
+    autoWatchCreatedTasks: z.boolean(),
     taskCommentEnabled: z.boolean(),
     taskStatusChangeEnabled: z.boolean(),
     dueDateReminderEnabled: z.boolean(),
