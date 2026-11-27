@@ -5064,7 +5064,9 @@
 			"mentioned": "Вас згадали",
 			"timeLoggedOnTask": "Записано час: «{{title}}»",
 			"timeLoggedOnUntitled": "Записано час у завданні",
-			"workspaceCreated": "Робочий простір «{{name}}» створено"
+			"workspaceCreated": "Робочий простір «{{name}}» створено",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "Ще {{count}} нове сповіщення",

@@ -4900,7 +4900,9 @@
 			"mentioned": "Σας ανέφεραν",
 			"timeLoggedOnTask": "Καταγράφηκε χρόνος στην «{{title}}»",
 			"timeLoggedOnUntitled": "Καταγράφηκε χρόνος σε μια εργασία",
-			"workspaceCreated": "Ο χώρος εργασίας «{{name}}» δημιουργήθηκε"
+			"workspaceCreated": "Ο χώρος εργασίας «{{name}}» δημιουργήθηκε",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "{{count}} ακόμα νέα ειδοποίηση",

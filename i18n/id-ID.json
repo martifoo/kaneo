@@ -4818,7 +4818,9 @@
 			"mentioned": "Anda disebut",
 			"timeLoggedOnTask": "Waktu dicatat di “{{title}}”",
 			"timeLoggedOnUntitled": "Waktu dicatat di sebuah tugas",
-			"workspaceCreated": "Ruang kerja “{{name}}” dibuat"
+			"workspaceCreated": "Ruang kerja “{{name}}” dibuat",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_other": "{{count}} notifikasi baru lainnya",

@@ -190,6 +190,9 @@ export function useUserWebSocket() {
               void queryClient.invalidateQueries({ queryKey });
             reconcileProjectAccess(queryClient, workspaceId, () => !disposed);
           }
+          if (message.type === "TASK_WATCH_CHANGED") {
+            void queryClient.invalidateQueries({ queryKey: ["task"] });
+          }
           if (message.type === "NOTIFICATION_CREATED") {
             queryClient.invalidateQueries({ queryKey: ["notifications"] });
           }

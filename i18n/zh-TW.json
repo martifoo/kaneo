@@ -4739,7 +4739,9 @@
 			"taskCreated": "有新任務指派給你",
 			"timeLoggedOnTask": "已記錄「{{title}}」的工時",
 			"timeLoggedOnUntitled": "已記錄任務工時",
-			"workspaceCreated": "已建立工作區「{{name}}」"
+			"workspaceCreated": "已建立工作區「{{name}}」",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "清除",

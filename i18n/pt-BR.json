@@ -4907,7 +4907,9 @@
 			"taskCreated": "Nova tarefa atribuída a você",
 			"timeLoggedOnTask": "Tempo registrado em “{{title}}”",
 			"timeLoggedOnUntitled": "Tempo registrado em uma tarefa",
-			"workspaceCreated": "Espaço de trabalho “{{name}}” criado"
+			"workspaceCreated": "Espaço de trabalho “{{name}}” criado",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "Limpar",

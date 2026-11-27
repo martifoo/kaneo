@@ -4900,7 +4900,9 @@
 			"mentioned": "आपका उल्लेख किया गया",
 			"timeLoggedOnTask": "“{{title}}” पर समय दर्ज किया गया",
 			"timeLoggedOnUntitled": "एक कार्य पर समय दर्ज किया गया",
-			"workspaceCreated": "वर्कस्पेस “{{name}}” बनाया गया"
+			"workspaceCreated": "वर्कस्पेस “{{name}}” बनाया गया",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "{{count}} और नई सूचना",

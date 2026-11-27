@@ -5064,7 +5064,9 @@
 			"mentioned": "Wspomniano o Tobie",
 			"timeLoggedOnTask": "Zarejestrowano czas: „{{title}}”",
 			"timeLoggedOnUntitled": "Zarejestrowano czas w zadaniu",
-			"workspaceCreated": "Utworzono obszar roboczy „{{name}}”"
+			"workspaceCreated": "Utworzono obszar roboczy „{{name}}”",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "Jeszcze {{count}} nowe powiadomienie",

@@ -17905,6 +17905,12 @@
 						},
 						"workspaceCreated": {
 							"type": "string"
+						},
+						"watchedAssigneeChanged": {
+							"type": "string"
+						},
+						"watchedAssigneeChangedContent": {
+							"type": "string"
 						}
 					},
 					"required": [
@@ -17922,7 +17928,9 @@
 						"mentioned",
 						"timeLoggedOnTask",
 						"timeLoggedOnUntitled",
-						"workspaceCreated"
+						"workspaceCreated",
+						"watchedAssigneeChanged",
+						"watchedAssigneeChangedContent"
 					]
 				},
 				"background": {

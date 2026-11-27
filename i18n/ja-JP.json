@@ -4739,7 +4739,9 @@
 			"taskCreated": "新しいタスクが割り当てられました",
 			"timeLoggedOnTask": "「{{title}}」の作業時間が記録されました",
 			"timeLoggedOnUntitled": "タスクの作業時間が記録されました",
-			"workspaceCreated": "ワークスペース「{{name}}」を作成しました"
+			"workspaceCreated": "ワークスペース「{{name}}」を作成しました",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "クリア",

@@ -4823,7 +4823,9 @@
 			"taskCreated": "Size yeni talep atandı",
 			"timeLoggedOnTask": "“{{title}}” için süre kaydedildi",
 			"timeLoggedOnUntitled": "Bir talep için süre kaydedildi",
-			"workspaceCreated": "“{{name}}” çalışma alanı oluşturuldu"
+			"workspaceCreated": "“{{name}}” çalışma alanı oluşturuldu",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "Temizle",

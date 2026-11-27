@@ -111,6 +111,15 @@ export function describeNotification(n: Notification): NotificationText {
         title: i18n.t("mobile:notificationText.taskCreated"),
         body: taskTitle,
       };
+    case "task_watched_assignee_changed":
+      return {
+        title: i18n.t("mobile:notificationText.watchedAssigneeChanged"),
+        body: taskTitle
+          ? i18n.t("mobile:notificationText.watchedAssigneeChangedContent", {
+              taskTitle,
+            })
+          : null,
+      };
     case "task_assignee_changed":
       return {
         title: actor

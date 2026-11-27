@@ -4900,7 +4900,9 @@
 			"mentioned": "Du wurdest erwähnt",
 			"timeLoggedOnTask": "Zeit für „{{title}}“ erfasst",
 			"timeLoggedOnUntitled": "Zeit für eine Aufgabe erfasst",
-			"workspaceCreated": "Workspace „{{name}}“ erstellt"
+			"workspaceCreated": "Workspace „{{name}}“ erstellt",
+			"watchedAssigneeChanged": "Zuständigkeit geändert",
+			"watchedAssigneeChangedContent": "Die zuständige Person für {{taskTitle}} hat sich geändert."
 		},
 		"background": {
 			"summary_one": "{{count}} weitere neue Benachrichtigung",

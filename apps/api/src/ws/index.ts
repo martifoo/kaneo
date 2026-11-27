@@ -1066,6 +1066,11 @@ subscribeToEvent<{
   );
 });
 
+// Invalidate personal task details without exposing task IDs to scoped API keys.
+subscribeToEvent<{ userId: string }>("task.watch_changed", async (data) => {
+  broadcastToUser(data.userId, { type: "TASK_WATCH_CHANGED" });
+});
+
 subscribeToEvent<{ notificationId: string; userId: string }>(
   "notification.created",
   async (data) => {

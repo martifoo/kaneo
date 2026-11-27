@@ -4982,7 +4982,9 @@
 			"mentioned": "Vous avez été mentionné",
 			"timeLoggedOnTask": "Temps saisi sur « {{title}} »",
 			"timeLoggedOnUntitled": "Temps saisi sur une tâche",
-			"workspaceCreated": "Espace de travail « {{name}} » créé"
+			"workspaceCreated": "Espace de travail « {{name}} » créé",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "{{count}} autre nouvelle notification",

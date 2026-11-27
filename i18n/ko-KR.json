@@ -4739,7 +4739,9 @@
 			"taskCreated": "새 작업이 할당되었습니다",
 			"timeLoggedOnTask": "“{{title}}”에 시간이 기록되었습니다",
 			"timeLoggedOnUntitled": "작업에 시간이 기록되었습니다",
-			"workspaceCreated": "“{{name}}” 워크스페이스가 생성되었습니다"
+			"workspaceCreated": "“{{name}}” 워크스페이스가 생성되었습니다",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "지우기",

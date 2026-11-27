@@ -4823,7 +4823,9 @@
 			"taskCreated": "Sizə yeni tapşırıq təyin edildi",
 			"timeLoggedOnTask": "“{{title}}” üçün vaxt qeydə alındı",
 			"timeLoggedOnUntitled": "Tapşırıq üçün vaxt qeydə alındı",
-			"workspaceCreated": "“{{name}}” iş sahəsi yaradıldı"
+			"workspaceCreated": "“{{name}}” iş sahəsi yaradıldı",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "Təmizlə",

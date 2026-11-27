@@ -1,4 +1,5 @@
 import { and, eq } from "drizzle-orm";
+import { publishEvent } from "../../events";
 import db from "../../database";
 import { taskWatcherTable } from "../../database/schema";
 
@@ -23,5 +24,6 @@ export async function setTaskWatch(
       );
   }
 
+  await publishEvent("task.watch_changed", { userId });
   return { watching };
 }

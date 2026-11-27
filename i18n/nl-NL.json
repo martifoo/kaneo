@@ -4823,7 +4823,9 @@
 			"taskCreated": "Nieuwe taak aan jou toegewezen",
 			"timeLoggedOnTask": "Tijd geregistreerd voor “{{title}}”",
 			"timeLoggedOnUntitled": "Tijd geregistreerd voor een taak",
-			"workspaceCreated": "Werkruimte “{{name}}” aangemaakt"
+			"workspaceCreated": "Werkruimte “{{name}}” aangemaakt",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"picker": {
 			"clear": "Wissen",

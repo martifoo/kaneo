@@ -4818,7 +4818,9 @@
 			"mentioned": "Bạn được nhắc đến",
 			"timeLoggedOnTask": "Đã ghi thời gian cho “{{title}}”",
 			"timeLoggedOnUntitled": "Đã ghi thời gian cho một công việc",
-			"workspaceCreated": "Đã tạo không gian làm việc “{{name}}”"
+			"workspaceCreated": "Đã tạo không gian làm việc “{{name}}”",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_other": "Thêm {{count}} thông báo mới",

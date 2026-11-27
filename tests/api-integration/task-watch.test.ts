@@ -1,3 +1,4 @@
+import { addUserConnection, removeUserConnection } from "../../apps/api/src/ws";
 import { and, eq } from "drizzle-orm";
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import "../../apps/api/src/notification";
@@ -86,6 +87,30 @@ const notificationTypesFor = async (userId: string) =>
   (await notificationsFor(userId)).map(({ type }) => type).sort();
 
 describe("task watching", () => {
+  it("broadcasts watch changes to every session of the watcher only", async () => {
+    const { watcher, actor, task } = await fixture();
+    const sockets = [vi.fn(), vi.fn(), vi.fn()];
+    const users = [watcher.user.id, watcher.user.id, actor.user.id];
+    const connections = sockets.map((send, i) =>
+      addUserConnection(users[i], { send, readyState: 1 } as Parameters<
+        typeof addUserConnection
+      >[1]),
+    );
+    try {
+      await setTaskWatch(task.id, watcher.user.id, true);
+      await setTaskWatch(task.id, watcher.user.id, false);
+      for (const send of sockets.slice(0, 2)) {
+        expect(send.mock.calls.map(([data]) => JSON.parse(data))).toEqual([
+          { type: "TASK_WATCH_CHANGED" },
+          { type: "TASK_WATCH_CHANGED" },
+        ]);
+      }
+      expect(sockets[2]).not.toHaveBeenCalled();
+    } finally {
+      connections.forEach((conn, i) => removeUserConnection(users[i], conn));
+    }
+  });
+
   it("only watches newly created tasks when the creator opts in, and respects unwatch", async () => {
     const { actor, teammate, task } = await fixture();
     const create = () =>

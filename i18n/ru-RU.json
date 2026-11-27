@@ -5116,7 +5116,9 @@
 			"mentioned": "Вас упомянули",
 			"timeLoggedOnTask": "Учтено время: «{{title}}»",
 			"timeLoggedOnUntitled": "Учтено время в задаче",
-			"workspaceCreated": "Рабочая область «{{name}}» создана"
+			"workspaceCreated": "Рабочая область «{{name}}» создана",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "Ещё {{count}} новое уведомление",

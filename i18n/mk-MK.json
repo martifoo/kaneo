@@ -4900,7 +4900,9 @@
 			"mentioned": "Спомнат си",
 			"timeLoggedOnTask": "Внесено време на „{{title}}“",
 			"timeLoggedOnUntitled": "Внесено време на задача",
-			"workspaceCreated": "Работниот простор „{{name}}“ е создаден"
+			"workspaceCreated": "Работниот простор „{{name}}“ е создаден",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "Уште {{count}} ново известување",

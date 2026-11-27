@@ -4900,7 +4900,9 @@
 			"mentioned": "You were mentioned",
 			"timeLoggedOnTask": "Time logged on “{{title}}”",
 			"timeLoggedOnUntitled": "Time logged on a task",
-			"workspaceCreated": "Workspace “{{name}}” created"
+			"workspaceCreated": "Workspace “{{name}}” created",
+			"watchedAssigneeChanged": "Task assignee changed",
+			"watchedAssigneeChangedContent": "The assignee of {{taskTitle}} changed."
 		},
 		"background": {
 			"summary_one": "{{count}} more new notification",
